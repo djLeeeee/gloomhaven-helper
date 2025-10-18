@@ -1,0 +1,98 @@
+# 1 G-10 Black Barrow
+
+Links: Barrow Lair – #2
+
+Requirements : None
+Goal : Kill all enemies
+Introduction :
+
+Conclusion :
+
+The hill is easy enough to find—a short
+journey past the New Market Gate and
+you see it jutting out on the edge of the
+Corpsewood, looking like a rat under a rug.
+Moving closer you see the mound is formed
+from a black earth. Its small, overgrown
+entrance presents a worn set of stone stairs
+leading down into the darkness.
+
+With the last bandit dead, you take a moment
+to catch your breath and steel yourself
+against the visions of living remains ripping
+at your flesh. Your target is not among the
+dead, and you shudder to think what horrors
+still await you in the catacombs below. 2
+
+New Location :
+Barrow Lair 2 (G-11)
+
+Party Achievement :
+First Steps
+
+As you descend, you gratefully notice light
+emanating from below. Unfortunately, the
+light is accompanied by the unmistakable
+stench of death. You contemplate what kind
+of thieves would make their camp in such a
+horrid place as you reach the bottom of the
+steps. Here you find your answer—a rough
+group of cutthroats who don’t seem to have
+taken very kindly to your sudden appearance.
+One in the back matches the description of
+your quarry.
+
+1
+
+“Take care of these unfortunates,” he says,
+backing out of the room. You can vaguely
+make out his silhouette as he retreats down a
+hallway and through a door to his left.
+“Well, it’s not every day we get people stupid
+enough to hand-deliver their valuables to us,”
+grins one of the larger bandits, unsheathing a
+rusty blade. “We’ll be killing you now.”
+
+07
+
+Joke’s on them. If you had any valuables, you
+probably wouldn’t be down here in the first
+place.
+
+Maps :
+
+1
+
+L1a
+G1b
+I1b
+
+Kicking through the door, you find yourself
+face-to-face with the reason these bandits
+chose this particular hole to nest in: animate
+bones—unholy abominations of necromantic
+power.
+Nothing more to do but lay them to rest
+along with the remainder of this troublesome
+rabble.
+
+Bandit
+Guard
+
+Bandit
+Archer
+
+Living
+Bones
+
+Treasure
+Tile (x1)
+
+Damage
+Trap (x2)
+
+Table (x2)
+
+3
+
+

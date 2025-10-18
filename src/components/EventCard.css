@@ -1,0 +1,230 @@
+.event-card {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 20px 0;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  border: 2px solid #0f3460;
+}
+
+.event-header {
+  border-bottom: 2px solid #e94560;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+}
+
+.event-title {
+  color: #e94560;
+  margin: 0;
+  font-size: 1.8rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.event-body {
+  color: #f1f1f1;
+}
+
+.event-description {
+  background: rgba(15, 52, 96, 0.3);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  line-height: 1.6;
+  border-left: 4px solid #e94560;
+}
+
+.event-description p {
+  margin: 8px 0;
+}
+
+.choices-container h3,
+.result-container h3 {
+  color: #e94560;
+  margin-bottom: 16px;
+  font-size: 1.3rem;
+}
+
+.choice-button {
+  width: 100%;
+  background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+  border: 2px solid #533483;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 10px 0;
+  color: #f1f1f1;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.choice-button:hover {
+  background: linear-gradient(135deg, #16213e 0%, #0f3460 100%);
+  border-color: #e94560;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(233, 69, 96, 0.4);
+}
+
+.choice-text {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.choice-requirement {
+  font-size: 0.9rem;
+  color: #ffd700;
+  font-style: italic;
+  margin-top: 8px;
+  padding: 4px 8px;
+  background: rgba(255, 215, 0, 0.1);
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.result-container {
+  background: rgba(15, 52, 96, 0.4);
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #533483;
+}
+
+.result-header {
+  margin-bottom: 16px;
+}
+
+.selected-choice-label {
+  background: rgba(233, 69, 96, 0.2);
+  color: #e94560;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  margin-top: 8px;
+  display: inline-block;
+  border: 1px solid #e94560;
+}
+
+.result-description {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 16px;
+  border-radius: 6px;
+  margin: 16px 0;
+  line-height: 1.6;
+  border-left: 4px solid #533483;
+}
+
+.result-description p {
+  margin: 8px 0;
+}
+
+.effects-container {
+  margin: 20px 0;
+}
+
+.effects-container h4 {
+  color: #e94560;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+.effects-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.effect {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.effect.positive {
+  background: rgba(46, 204, 113, 0.2);
+  color: #2ecc71;
+  border: 1px solid #2ecc71;
+}
+
+.effect.negative {
+  background: rgba(231, 76, 60, 0.2);
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+}
+
+.effect-icon {
+  font-size: 1.2rem;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.save-button {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex: 1;
+  min-width: 200px;
+}
+
+.save-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #2980b9 0%, #3498db 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.4);
+}
+
+.save-button:disabled {
+  background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.reset-button {
+  background: linear-gradient(135deg, #533483 0%, #e94560 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex: 1;
+  min-width: 200px;
+}
+
+.reset-button:hover {
+  background: linear-gradient(135deg, #e94560 0%, #533483 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(233, 69, 96, 0.4);
+}
+
+@media (max-width: 768px) {
+  .event-card {
+    padding: 16px;
+  }
+
+  .event-title {
+    font-size: 1.4rem;
+  }
+
+  .choice-text {
+    font-size: 1rem;
+  }
+
+  .effects-list {
+    flex-direction: column;
+  }
+}
